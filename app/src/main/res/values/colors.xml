@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#D3D3D3</color>
+    <color name="darkGray">#787878</color>
+    <color name="lightSteelBlue">#B0C4DE</color>
+    <color name="MainlyGREEN">#23C69F</color>
+    <color name="Cyprus">#0A3B2F</color>
+    <color name="coolBlue">#1167b1</color>
+    <color name="brightBlue">#2a9df4</color>
+    <color name="Rose">#E3242B</color>
+    <color name="Ruby">#900603</color>
+    <color name="Gold">#F9A601</color>
+    <color name="Flame">#EF6321</color>
+</resources>
